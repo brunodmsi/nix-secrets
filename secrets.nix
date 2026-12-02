@@ -9,6 +9,7 @@ let
 in
 {
   "prenotamiEnv.age".publicKeys = all;
+  "corvoEnv.age".publicKeys = all;
 
   # Cloudflare
   "cloudflareDnsApiCredentials.age".publicKeys = all;
